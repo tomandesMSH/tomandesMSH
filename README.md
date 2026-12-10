@@ -36,6 +36,17 @@ Všechny projekty jsou na [tomandes.eu](https://tomandes.eu/).
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cs,lua,html,css,js,ts,bootstrap,powershell,windows,blender,vercel&perline=13" />
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" /></a>
+<a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" /></a>
+<a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua" title="Lua" /></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" /></a>
+<a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" title="Bootstrap" /></a>
+<a href="https://learn.microsoft.com/powershell/"><img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" title="PowerShell" /></a>
+<a href="https://www.microsoft.com/windows"><img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" /></a>
+<a href="https://www.blender.org/"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" title="Blender" /></a>
+<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" title="Vercel" /></a>
 
 </div>
